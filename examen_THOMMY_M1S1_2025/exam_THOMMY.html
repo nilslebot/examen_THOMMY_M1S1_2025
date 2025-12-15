@@ -1,0 +1,127 @@
+<!Doctype html> <!--Indique qu'on utilise du HTML5-->
+<html lang="fr"></html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <meta charset = "UTF-8">
+        <title>Cuisine & Saveurs — Site vitrine</title>
+    </head>
+    <body>
+        <header>
+            <h2>CUISINE <br>& SAVEURS</h2>
+            <nav>
+                <a href="#acceuil" class="navigation">Acceuil</a>
+                <a href="#recettes" class="navigation">Recettes</a>
+                <a href="#menu" class="navigation">Menu</a>
+                <a href="#contact" class="navigation">Contact</a>
+            </nav>
+        </header>
+        <main>
+                <div class="bloc_gauche">
+                <section class="bloc">
+                    <section class="bienvenue">
+                    <div>
+                        <h1>Bienvenue sur Cuisine <br>& Saveurs
+                        </h1>
+                        <span>Un site dédié à la <strong>cuisine maison</strong>, aux recettes simples et au plaisir de partager.</span>
+                        <br>
+                        <br>
+                        <input class="découvrir" type="button" value="Découvrir nos recettes"/>
+                    </div>
+                    <img src="image_cuisine.jpg" alt="Photo d'une table de repas (image d'illustration)"/>
+                    </section>
+                </section>
+                <div class="bloc">
+                    <h2>Nos recettes</h2>
+                    <section>
+                        <div class="bloc2">
+                            <h3>Plats traditionnels</h3>
+                            <span>Cuisine familiale et recettes classiques.</span>
+                        </div>
+                        <div class="bloc2">
+                            <h3>Cuisine rapide</h3>
+                            <span>Des idées simples pour le quotidien.</span>
+                        </div>
+                        <div class="bloc2">
+                            <h3>Desserts maison</h3>
+                            <span>Gâteaux, tartes et douceurs.</span>
+                        </div>
+                    </section>
+                </div>
+                <div class="bloc">
+                    <h2>Exemple de menu</h2>
+                    <span>Un aperçu (fictif) de nos propositions du jour :</span>
+                    <table border="1" cellpadding="8">
+                        <tbody>
+                            <td>Plat</td>
+                            <td>Description</td>
+                            <td>Prix</td>
+                        </tbody>
+                        <tr>
+                            <td>Velouté de saison</td>
+                            <td>Crème légère, croûtons, herbes</td>
+                            <td>6€</td>
+                        </tr>
+                        <tr>
+                            <td>Poulet rôti</td>
+                            <td>Pommes de terre & jus maison</td>
+                            <td>14€</td>
+                        </tr>
+                        <tr>
+                            <td>Tarte aux pommes</td>
+                            <td>Servie tiède, touche de cannelle</td>
+                            <td>7€</td>
+                        </tr>
+                    </table>
+                </div>
+                </div>
+                <div class="bloc_droite">
+                    <div class="bloc">
+                        <h2>À propos</h2>
+                        <span>Cuisine & Saveurs est un projet fictif créé pour s'entraîner à la création de pages web en <strong>HTML</strong> et CSS.</span>
+                        <ul>
+                            <li>Produits simples</li>
+                            <li>Recettes accessibles</li>
+                            <li>Passion de la cuisine</li>
+                        </ul>
+                    </div>
+                    <div class="bloc">
+                        <h2>Inspiration</h2>
+                        <blockquote cite="https://www.mangerbouger.fr/">"La cuisine, c'est le cœur de la maison."</blockquote>
+                    </div>
+                    <div class="bloc">
+                        <h2>Contact</h2>
+                        <label for= "Nom">Nom :</label>
+                        <br>
+                        <input
+                        type="text"
+                        name="Nom"
+                        size="10"
+                        placeholder="Votre nom"/>
+                        <br>
+                        <br>
+                        <label for= "Email">Email :</label>
+                        <br>
+                        <input
+                        type="text"
+                        name="Email"
+                        size="10"
+                        placeholder="exemple@gmail.com"/>
+                        <br>
+                        <br>
+                        <label for= "Message">Message :</label>
+                        <br>
+                        <input
+                        type="text"
+                        name="Message"
+                        size="10"
+                        placeholder="Votre message..."/>
+                        <br>
+                        <br>
+                        <input type= "button" value= "Envoyer"/>
+                    </div>
+                </div>
+        </main>
+        <footer>
+            © 2025 -- Cuisine & Saveurs | Documentation MDN
+        </footer>
+    </body>
